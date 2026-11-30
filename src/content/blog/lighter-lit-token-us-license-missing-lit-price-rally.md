@@ -3,8 +3,8 @@ title: "Lighter's US License Is Still Missing — So Why Is LIT Suddenly Surging
 description: "Lighter's LIT token jumped as traders focused on its planned US regulatory expansion, rising derivatives activity and ongoing token buybacks. But the CFTC approval is still not confirmed."
 pubDate: 2026-11-30
 category: "Market News"
-image: "/images/lighter-lit-token-us-license-rally.png"
-cover: "/images/lighter-lit-token-us-license-rally.png"
+image: "/images/lighter-lit-token-cftc-us-license-rally.png"
+cover: "/images/lighter-lit-token-cftc-us-license-rally.png"
 imageAlt: "Lighter LIT token rising against a futuristic US financial market backdrop"
 slug: "lighter-lit-token-us-license-missing-lit-price-rally"
 author: "CoinAINews Editorial Team"
