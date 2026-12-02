@@ -3,8 +3,8 @@ title: "Coinbase CEO Wants to Break Wall Street's Biggest Investment Barrier —
 description: "Coinbase CEO Brian Armstrong backs accredited investor reform as the SEC considers an exam that could give ordinary Americans access to private investments."
 pubDate: 2026-12-02
 category: "Market News"
-image: "/images/coinbase-brian-armstrong-wall-street-investment-reform.png"
-cover: "/images/coinbase-brian-armstrong-wall-street-investment-reform.png"
+image: "/images/coinbase-brian-armstrong-accredited-investor-reform.png"
+cover: "/images/coinbase-brian-armstrong-accredited-investor-reform.png"
 imageAlt: "Coinbase CEO Brian Armstrong advocating for accredited investor reform as SEC considers investment knowledge exam"
 slug: "coinbase-brian-armstrong-accredited-investor-exam-sec-reform"
 author: "CoinAINews Editorial Team"
