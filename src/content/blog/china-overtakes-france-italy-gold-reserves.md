@@ -3,8 +3,8 @@ title: "France and Italy Just Lost Their Gold Ranking Battle to China — Here's
 description: "China's gold reserves have reached 2,455.3 tonnes after 25 consecutive months of buying, moving ahead of France and Italy."
 pubDate: 2026-12-08
 category: "Market News"
-image: "/images/china-overtakes-france-italy-gold-reserves-2026.png"
-cover: "/images/china-overtakes-france-italy-gold-reserves-2026.png"
+image: "/images/china-gold-reserves-overtake-france-italy-2026.png"
+cover: "/images/china-gold-reserves-overtake-france-italy-2026.png"
 imageAlt: "China's gold reserves surpass France and Italy as the PBOC continues buying bullion"
 slug: "china-overtakes-france-italy-gold-reserves"
 author: "CoinAINews Editorial Team"
