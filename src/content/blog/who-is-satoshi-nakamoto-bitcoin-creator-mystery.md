@@ -3,8 +3,8 @@ title: "Who Is the Real Satoshi Nakamoto? 6 Suspects Emerge as Bitcoin's Biggest
 description: "Who is the real Satoshi Nakamoto? Explore six Bitcoin creator theories, the 2026 Adam Back investigation and the mystery of 1.1 million BTC."
 pubDate: 2026-12-12
 category: "Bitcoin News"
-image: "/images/satoshi-nakamoto-bitcoin-creator-mystery.png"
-cover: "/images/satoshi-nakamoto-bitcoin-creator-mystery.png"
+image: "/images/satoshi-nakamoto-bitcoin-creator-1-million-btc-mystery.png"
+cover: "/images/satoshi-nakamoto-bitcoin-creator-1-million-btc-mystery.png"
 imageAlt: "Mysterious identity of Satoshi Nakamoto, the anonymous creator of Bitcoin"
 slug: "who-is-satoshi-nakamoto-bitcoin-creator-mystery"
 author: "CoinAINews Editorial Team"
