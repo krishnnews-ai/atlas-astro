@@ -3,8 +3,8 @@ title: "Your USDT Transactions Could Soon Become Private! Zama Brings Confidenti
 description: "Zama launches its confidential token protocol on BNB Chain testnet, using FHE encryption to hide stablecoin balances and transfer amounts ahead of its planned 2027 mainnet launch."
 pubDate: 2026-12-15
 category: "Altcoin News"
-image: "/images/zama-bnb-chain-confidential-usdt-private-transactions.png"
-cover: "/images/zama-bnb-chain-confidential-usdt-private-transactions.png"
+image: "/images/zama-bnb-chain-private-usdt-transactions.png"
+cover: "/images/zama-bnb-chain-private-usdt-transactions.png"
 imageAlt: "Zama introduces encrypted stablecoin transactions and confidential USDT payments on BNB Chain"
 slug: "zama-private-usdt-transactions-bnb-chain-testnet-2027"
 author: "CoinAINews Editorial Team"
