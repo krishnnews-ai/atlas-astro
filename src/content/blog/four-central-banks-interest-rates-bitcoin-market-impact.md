@@ -3,8 +3,8 @@ title: "The Cheap-Money Era Is Under Threat: Why Stocks and Bitcoin Are Watching
 description: "Four major central banks are facing key rate decisions. Discover why tighter monetary policy could affect global stocks, bonds and Bitcoin."
 pubDate: 2026-12-17
 category: "Market News"
-image: "/images/central-banks-global-markets-bitcoin-liquidity.png"
-cover: "/images/central-banks-global-markets-bitcoin-liquidity.png"
+image: "/images/four-central-banks-global-markets-bitcoin-liquidity.png"
+cover: "/images/four-central-banks-global-markets-bitcoin-liquidity.png"
 imageAlt: "Four major central banks making interest rate decisions impacting global stocks, bonds and Bitcoin liquidity"
 slug: "four-central-banks-interest-rates-bitcoin-market-impact"
 author: "CoinAINews Editorial Team"
