@@ -3,8 +3,8 @@ title: "Canada's $250,000,000,000 India Bet: 15-Year Investment Deal Could Trans
 description: "Canada's $250 billion investment commitment to India over 15 years could boost infrastructure, manufacturing, nuclear energy and critical minerals."
 pubDate: 2026-12-18
 category: "Market News"
-image: "/images/canada-india-250-billion-investment-trade-deal.png"
-cover: "/images/canada-india-250-billion-investment-trade-deal.png"
+image: "/images/india-250-billion-investment-trade-deal.png"
+cover: "/images/india-250-billion-investment-trade-deal.png"
 imageAlt: "Canada and India economic partnership with a $250 billion long-term investment commitment"
 slug: "canada-250-billion-investment-commitment-india-15-years"
 author: "CoinAINews Editorial Team"
