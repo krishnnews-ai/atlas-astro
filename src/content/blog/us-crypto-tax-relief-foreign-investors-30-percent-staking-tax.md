@@ -31,8 +31,6 @@ ogDescription: "A major US tax development gives qualifying foreign crypto inves
 draft: false
 ---
 
-# US Crypto Tax Relief: IRS Eases 30% Staking Tax for Foreign Investors
-
 The United States has delivered a major tax-related boost to international cryptocurrency investors. The Internal Revenue Service (IRS) has introduced temporary relief from the 30% withholding tax on qualifying crypto staking rewards earned by foreign investors.
 
 The development could make staking more attractive for international participants in proof-of-stake blockchain networks, particularly those using US-based exchanges, custodians and investment platforms.
