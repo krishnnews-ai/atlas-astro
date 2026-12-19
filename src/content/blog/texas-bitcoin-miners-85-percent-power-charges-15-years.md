@@ -3,8 +3,8 @@ title: "Texas Hits Bitcoin Miners With 85% Power Charges Even When They Shut Dow
 description: "Texas approves new electricity rules requiring qualifying Bitcoin miners and AI data centers to pay transmission charges based on at least 85% of contracted peak demand for 15 years."
 pubDate: 2026-12-19
 category: "Market News"
-image: "/images/texas-bitcoin-miners-ai-data-centers-power-grid-rules.png"
-cover: "/images/texas-bitcoin-miners-ai-data-centers-power-grid-rules.png"
+image: "/images/texas-bitcoin-miners-85-percent-electricity-charges.png"
+cover: "/images/texas-bitcoin-miners-85-percent-electricity-charges.png"
 imageAlt: "Texas Bitcoin miners and AI data centers facing new power grid rules and 85% transmission charges"
 slug: "texas-bitcoin-miners-85-percent-power-charges-15-years"
 author: "CoinAINews Editorial Team"
