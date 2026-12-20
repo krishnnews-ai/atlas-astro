@@ -1,0 +1,105 @@
+---
+title: "Warren Buffett's Coca-Cola Investment Now Pays Berkshire $848 Million Annually"
+description: "Warren Buffett's $1.3 billion Coca-Cola investment now generates $848 million in annual dividends for Berkshire Hathaway, with 400 million shares still held."
+pubDate: 2026-12-19
+category: "Market News"
+image: "/images/warren-buffett-coca-cola-1-3-billion-investment.png"
+cover: "/images/warren-buffett-coca-cola-1-3-billion-investment.png"
+imageAlt: "Warren Buffett's Coca-Cola investment generating $848 million in annual dividends for Berkshire Hathaway"
+slug: "warren-buffett-coca-cola-investment-848-million-dividends"
+author: "CoinAINews Editorial Team"
+focusKeyword: "Warren Buffett Coca-Cola investment"
+keywords:
+  - Warren Buffett Coca-Cola investment
+  - Berkshire Hathaway Coca-Cola shares
+  - Warren Buffett dividend strategy
+  - Coca-Cola dividend 2026
+  - $848 million Coca-Cola dividend
+  - Warren Buffett stock investments
+  - Coca-Cola 400 million shares
+tags:
+  - Warren Buffett
+  - Coca-Cola
+  - Berkshire Hathaway
+  - Stock Market
+  - Dividends
+  - Investing
+  - Wall Street
+draft: false
+---
+
+Some investments create profits for a few years. Others keep generating cash for decades. Warren Buffett's legendary investment in Coca-Cola belongs to the second category.
+
+What began as a roughly $1.3 billion investment has become one of Berkshire Hathaway's most remarkable long-term success stories. Nearly four decades after the company started buying Coca-Cola shares, it still holds the entire 400 million-share position and receives approximately $848 million in annual dividends at the current payout rate.
+
+Even more remarkable? Berkshire has never sold a single Coca-Cola share.
+
+## From a $1.3 Billion Investment to a $37 Billion Stake
+
+Berkshire Hathaway began building its Coca-Cola position in 1988 and completed its purchases in August 1994.
+
+The total investment was approximately $1.3 billion, giving the company ownership of 400 million shares. That holding represents around 9.3% of Coca-Cola.
+
+Based on recent market prices, the stake is now worth approximately $37 billion.
+
+The transformation shows what can happen when an investor holds a successful business through multiple economic cycles instead of constantly buying and selling shares.
+
+Buffett's approach was based on identifying businesses with strong brands, established customer demand and the ability to generate cash over long periods.
+
+Coca-Cola, with its global distribution network and internationally recognized products, became one of his most famous long-term investments.
+
+## Coca-Cola Sends Berkshire a $212 Million Dividend Check
+
+The latest dividend payment highlights just how valuable this investment has become.
+
+On December 15, 2026, Coca-Cola paid Berkshire Hathaway approximately $212 million in quarterly dividends.
+
+The payment was based on a quarterly dividend of $0.53 per share across Berkshire's 400 million shares.
+
+That brought Berkshire's total Coca-Cola dividend income for 2026 to approximately $848 million.
+
+Here is how the numbers work:
+
+- Shares owned: 400 million
+- Quarterly dividend per share: $0.53
+- Quarterly income: $212 million
+- Annual dividend income: $848 million
+- Original investment: Approximately $1.3 billion
+
+In other words, Coca-Cola is currently generating roughly $2.3 million in dividend income for Berkshire every day.
+
+## Buffett's Original Investment Now Generates a 65% Yield
+
+One of the most extraordinary aspects of this investment is its yield on cost.
+
+At the current annual dividend rate of $2.12 per share, Berkshire receives approximately $848 million each year.
+
+Compared with its original $1.3 billion investment, that represents an annual dividend yield of roughly 65%.
+
+This does not mean Coca-Cola offers a 65% dividend yield to someone purchasing its shares today. The calculation is based on Berkshire's historical purchase cost.
+
+For new investors, the dividend yield is considerably lower because Coca-Cola's share price has increased substantially over the years.
+
+Still, Berkshire's experience demonstrates the financial impact of holding a dividend-paying business for decades while its distributions grow.
+
+## Warren Buffett's Investment Legacy Continues Under Greg Abel
+
+Although Warren Buffett is no longer alive, his Coca-Cola investment remains part of Berkshire Hathaway's portfolio.
+
+Greg Abel, who took over as Berkshire Hathaway's CEO in 2026, now leads the company that continues to benefit from this long-standing position.
+
+The Coca-Cola investment also reflects a principle Buffett repeatedly emphasized: owning excellent businesses for the long term rather than constantly trading in and out of the market.
+
+For Berkshire, the Coca-Cola story is no longer simply about a successful stock purchase. It is about decades of dividend growth, a valuable ownership stake and a steady stream of cash generated by a business that has remained part of its portfolio for generations.
+
+Nearly 38 years after Berkshire first started buying Coca-Cola shares, the investment is still delivering millions of dollars in income every day.
+
+And the company has not needed to sell a single share to collect it.
+
+---
+
+## Related Reading
+
+- [Warren Buffett News](/category/warren-buffett-news)
+- [Dividend Investing News](/category/dividend-investing-news)
+- [Stock Market News](/category/stock-market-news)
