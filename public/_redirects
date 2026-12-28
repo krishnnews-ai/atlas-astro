@@ -1,12 +1,107 @@
 # ============================================
-# CoinAI News — Redirects
+# CoinAI News — Exact 301 Redirects (102 URLs)
 # ============================================
 
-# 1. Blogger date-based posts (/2023/10/post-name.html → /post-name/)
-/20:year/:month/:slug.html  /:slug/  301
-
-# 2. Blogger pages (/p/about-us.html → /about-us/)
-/p/:slug.html  /:slug/  301
-
-# 3. Trailing slash fix
+/2026/10/near-intents-faces-38-million-exploit.html  /near-intents-faces-38-million-exploit/  301
+/2026/10/former-fed-advisers-dating-site-scandal.html  /former-fed-advisers-dating-site-scandal/  301
+/2026/09/cz-hints-crypto-pump-is-coming-soon.html  /cz-hints-crypto-pump-is-coming-soon/  301
+/2026/09/trader-turns-105m-aster-long-into-65.html  /trader-turns-105m-aster-long-into-65/  301
+/2026/09/valour-launches-zcash-etp-on-spotlight.html  /valour-launches-zcash-etp-on-spotlight/  301
+/2026/09/zuckerberg-says-superintelligence-will.html  /zuckerberg-says-superintelligence-will/  301
+/2026/09/thieves-steal-two-nvidia-trailers.html  /thieves-steal-two-nvidia-trailers/  301
+/2026/09/bitcoin-needs-95300-to-flip-meta-and-re.html  /bitcoin-needs-95300-to-flip-meta-and-re/  301
+/2026/09/uk-banks-complete-first-interbank.html  /uk-banks-complete-first-interbank/  301
+/2026/09/arthur-hayes-ai-safety-anthropic-ipo-2026.html  /arthur-hayes-ai-safety-anthropic-ipo-2026/  301
+/2026/09/ecb-pontes-tokenized-assets-central-bank-money-2028.html  /ecb-pontes-tokenized-assets-central-bank-money-2028/  301
+/2026/09/rex-tuttle-assx-2x-etf-strive-bitcoin-treasury.html  /rex-tuttle-assx-2x-etf-strive-bitcoin-treasury/  301
+/2026/09/brazil-securities-regulator-launches-tokenization-working-group.html  /brazil-securities-regulator-launches-tokenization-working-group/  301
+/2026/09/clarity-act-stalls-in-senate-as_01396500536.html  /clarity-act-stalls-in-senate-as_01396500536/  301
+/2026/09/revolut-data-breach-hacker-launches.html  /revolut-data-breach-hacker-launches/  301
+/2026/09/nvidia-ceo-jensen-huang-calls-ai.html  /nvidia-ceo-jensen-huang-calls-ai/  301
+/2026/09/balancer-could-shut-down-9m-treasury.html  /balancer-could-shut-down-9m-treasury/  301
+/2026/09/bitcoin-apocalypse-15-years-ago-btc.html  /bitcoin-apocalypse-15-years-ago-btc/  301
+/2026/09/ocean-protocol-launches-inference.html  /ocean-protocol-launches-inference/  301
+/2026/09/tesla-roadster-to-be-unveiled-october-1.html  /tesla-roadster-to-be-unveiled-october-1/  301
+/2026/09/bitcoin-faces-80k-supply-wall-as-long.html  /bitcoin-faces-80k-supply-wall-as-long/  301
+/2026/09/can-ai-autonomously-own-and-manage.html  /can-ai-autonomously-own-and-manage/  301
+/2026/09/pumpfun-app-temporarily-unavailable-on.html  /pumpfun-app-temporarily-unavailable-on/  301
+/2026/09/can-bitcoin-transaction-be-reversed-if.html  /can-bitcoin-transaction-be-reversed-if/  301
+/2026/09/senate-crypto-bill-faces-september-15.html  /senate-crypto-bill-faces-september-15/  301
+/2026/09/can-bitcoin-be-recovered-without-seed.html  /can-bitcoin-be-recovered-without-seed/  301
+/2026/09/nvidia-ceo-jensen-huang-says-agi-has.html  /nvidia-ceo-jensen-huang-says-agi-has/  301
+/2026/09/privacy-coins-surge-213-as-crypto.html  /privacy-coins-surge-213-as-crypto/  301
+/2026/09/fed-researchers-examine-whether-payment.html  /fed-researchers-examine-whether-payment/  301
+/2026/09/liquid-network-paused-after-nearly-4000.html  /liquid-network-paused-after-nearly-4000/  301
+/2026/09/hanwha-builds-tokenized-securities.html  /hanwha-builds-tokenized-securities/  301
+/2026/09/can-coinbase-reverse-bitcoin-sent-to-another-coinbase-user.html  /can-coinbase-reverse-bitcoin-sent-to-another-coinbase-user/  301
 /can-coinbase-reverse-bitcoin-sent-to-another-coinbase-user  /can-coinbase-reverse-bitcoin-sent-to-another-coinbase-user/  301
+/2026/09/can-pending-bitcoin-transaction-be.html  /can-pending-bitcoin-transaction-be/  301
+/2026/09/can-you-recover-crypto-sent-to-the-wrong-network.html  /can-you-recover-crypto-sent-to-the-wrong-network/  301
+/2026/09/can-bitcoin-transaction-be-reversed.html  /can-bitcoin-transaction-be-reversed/  301
+/2026/09/what-happens-if-you-send-bitcoin-to.html  /what-happens-if-you-send-bitcoin-to/  301
+/2026/09/how-to-move-encrypted-seedless-electrum.html  /how-to-move-encrypted-seedless-electrum/  301
+/2026/09/poland-crypto-bill-veto-parliament.html  /poland-crypto-bill-veto-parliament/  301
+/2026/09/bis-researchers-test-xrp-ledger-official-statistics.html  /bis-researchers-test-xrp-ledger-official-statistics/  301
+/2026/09/south-korea-tokenize-stocks-bonds-funds-2027.html  /south-korea-tokenize-stocks-bonds-funds-2027/  301
+/2026/09/bitcoins-4-year-cycle-may-be-changing.html  /bitcoins-4-year-cycle-may-be-changing/  301
+/2026/09/trump-1-coin-is-here-us-mints-new.html  /trump-1-coin-is-here-us-mints-new/  301
+/2026/08/dear-algorithm-only-show-us-1000x.html  /dear-algorithm-only-show-us-1000x/  301
+/2026/08/what-is-slippage-in-crypto-trading-and.html  /what-is-slippage-in-crypto-trading-and/  301
+/2026/08/solmate-adds-1000-sol-confirms-ai-push.html  /solmate-adds-1000-sol-confirms-ai-push/  301
+/2026/08/banks-rotating-into-ethereum-3x-faster.html  /banks-rotating-into-ethereum-3x-faster/  301
+/2026/08/standard-chartered-analyst-sees-100k.html  /standard-chartered-analyst-sees-100k/  301
+/2026/08/how-to-start-with-crypto-in-2026.html  /how-to-start-with-crypto-in-2026/  301
+/2026/08/trump-leaves-door-open-for-bigger-us.html  /trump-leaves-door-open-for-bigger-us/  301
+/2026/08/if-you-dont-move-your-crypto-before-q.html  /if-you-dont-move-your-crypto-before-q/  301
+/2026/08/ripples-ipo-stance-shifts-to-more.html  /ripples-ipo-stance-shifts-to-more/  301
+/2026/08/michael-saylors-message-to-bitcoin.html  /michael-saylors-message-to-bitcoin/  301
+/2026/08/cypherpunk-launches-major-zcash-mining.html  /cypherpunk-launches-major-zcash-mining/  301
+/2026/08/robinhoods-ai-trading-push-is-coming-to.html  /robinhoods-ai-trading-push-is-coming-to/  301
+/2026/08/tethers-kpmg-audit-is-done-but-its.html  /tethers-kpmg-audit-is-done-but-its/  301
+/2026/08/are-there-legit-crypto-recovery.html  /are-there-legit-crypto-recovery/  301
+/2026/08/can-stolen-crypto-be-recovered-yes-but.html  /can-stolen-crypto-be-recovered-yes-but/  301
+/2026/08/which-blockchain-certification-is-best.html  /which-blockchain-certification-is-best/  301
+/2026/08/the-most-underrated-crypto-projects_060856659.html  /the-most-underrated-crypto-projects_060856659/  301
+/2026/08/schwab-exec-cryptos-next-big-bet-may-be.html  /schwab-exec-cryptos-next-big-bet-may-be/  301
+/2026/08/saylors-digital-asset-spectrum-bitcoin.html  /saylors-digital-asset-spectrum-bitcoin/  301
+/2026/08/miden-to-launch-usdcx-privacy-first.html  /miden-to-launch-usdcx-privacy-first/  301
+/2026/08/coinbase-ceo-says-cryptos-financial.html  /coinbase-ceo-says-cryptos-financial/  301
+/2026/08/mara-sold-23093-btc-for-16b-in-h1-2026.html  /mara-sold-23093-btc-for-16b-in-h1-2026/  301
+/2026/08/coldcard-exploit-sparks-bitcoin-address.html  /coldcard-exploit-sparks-bitcoin-address/  301
+/2026/08/what-will-change-in-crypto-by-end-of.html  /what-will-change-in-crypto-by-end-of/  301
+/2026/08/ai-agent-reality-check-49-rephase.html  /ai-agent-reality-check-49-rephase/  301
+/2026/08/former-cftc-chair-chris-giancarlo.html  /former-cftc-chair-chris-giancarlo/  301
+/2026/08/ethereum-etfs-achieve-record-inflows-in.html  /ethereum-etfs-achieve-record-inflows-in/  301
+/2026/08/wells-fargo-to-offer-tokenized-deposits.html  /wells-fargo-to-offer-tokenized-deposits/  301
+/2026/08/bitcoins-final-bull-trap-chiefys-63k.html  /bitcoins-final-bull-trap-chiefys-63k/  301
+/2026/08/safepal-releases-weekly-top-cryptos.html  /safepal-releases-weekly-top-cryptos/  301
+/2026/08/bitcoin-investors-embrace-strategic.html  /bitcoin-investors-embrace-strategic/  301
+/2026/08/kucoin-launches-9th-anniversary-futures.html  /kucoin-launches-9th-anniversary-futures/  301
+/2026/08/10-of-weirdest-things-ever-tokenized-on.html  /10-of-weirdest-things-ever-tokenized-on/  301
+/2026/08/kimi-k3-ai-model-escapes-testing.html  /kimi-k3-ai-model-escapes-testing/  301
+/2026/08/cftc-warns-prediction-markets-against.html  /cftc-warns-prediction-markets-against/  301
+/2026/08/sandisk-revenue-surges-175-to-2025.html  /sandisk-revenue-surges-175-to-2025/  301
+/2026/08/michael-saylor-says-chatgpt-helped.html  /michael-saylor-says-chatgpt-helped/  301
+/2026/08/almost-everyone-rejects-it-aave-founder.html  /almost-everyone-rejects-it-aave-founder/  301
+/2026/08/hong-kong-launches-chainlink-powered.html  /hong-kong-launches-chainlink-powered/  301
+/2026/08/step-app-shuts-down-rise-and-fall-of.html  /step-app-shuts-down-rise-and-fall-of/  301
+/2026/08/grayscale-shakes-up-crypto-funds-bnb.html  /grayscale-shakes-up-crypto-funds-bnb/  301
+/2026/08/nft-startup-founder-charged-with-10.html  /nft-startup-founder-charged-with-10/  301
+/2026/08/only-48-hours-left-clarity-act-faces.html  /only-48-hours-left-clarity-act-faces/  301
+/2026/08/impact-of-ethereums-proposed-54-reward.html  /impact-of-ethereums-proposed-54-reward/  301
+/2026/08/web3-gaming-crash-15-billion-burned-as.html  /web3-gaming-crash-15-billion-burned-as/  301
+/2026/08/thorchain-promotes-native-bitcoin-swaps.html  /thorchain-promotes-native-bitcoin-swaps/  301
+/2026/08/sen-elizabeth-warren-calls-for-sec.html  /sen-elizabeth-warren-calls-for-sec/  301
+/2026/08/bingx-appoints-kevin-lee-as-chief.html  /bingx-appoints-kevin-lee-as-chief/  301
+/2026/08/microstrategy-boosts-usd-reserve-by-250.html  /microstrategy-boosts-usd-reserve-by-250/  301
+/2026/08/michael-saylors-strategy-sells-102.html  /michael-saylors-strategy-sells-102/  301
+/2026/08/justin-suns-htx-adapts-with-on-chain_01493911530.html  /justin-suns-htx-adapts-with-on-chain_01493911530/  301
+/2026/08/blackrock-bitcoin-etf-inflows-reach.html  /blackrock-bitcoin-etf-inflows-reach/  301
+/2026/08/binance-completes-scheduled-upgrade-for.html  /binance-completes-scheduled-upgrade-for/  301
+/2026/08/safepal-addresses-hardware-wallet-seed.html  /safepal-addresses-hardware-wallet-seed/  301
+/2026/08/BNB%20Chain%20Aims%20to%20Revolutionize%20Agent%20Economy%20with%20New%20Standards.html  /BNB%20Chain%20Aims%20to%20Revolutionize%20Agent%20Economy%20with%20New%20Standards/  301
+/2026/08/michael-saylor-compares-strc-to.html  /michael-saylor-compares-strc-to/  301
+/p/disclaimer-editorial-policy.html  /disclaimer-editorial-policy/  301
+/p/privacy-policy.html  /privacy-policy/  301
+/2026/08/kalshi-traders-predict-bitcoin-to-drop.html  /kalshi-traders-predict-bitcoin-to-drop/  301
+/2026/08/crypto-market-remains-resilient-amid.html  /crypto-market-remains-resilient-amid/  301
