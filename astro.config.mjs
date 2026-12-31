@@ -2,13 +2,11 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://www.coinainews.com',
+  site: 'https://coinainews.com',
   outDir: './build',
+  trailingSlash: 'always',
   integrations: [sitemap()],
-  build: { format: 'directory' },
-  redirects: {
-    '/20/:month/:slug.html': '/:slug/',
-    '/20/:year/:month/:slug.html': '/:slug/',
-    '/p/:slug.html': '/:slug/'
-  }
+  build: {
+    format: 'directory',
+  },
 });
