@@ -429,3 +429,24 @@ const today = new Date().toLocaleDateString('en-US', {
     {js && <script src={`/js/${js}.js`} is:inline></script>}
   </body>
 </html>
+Use code with caution.
+
+2. Matching astro.config.mjs (www locked)
+
+js
+import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
+
+export default defineConfig({
+  site: 'https://www.coinainews.com',
+  outDir: './build',
+  trailingSlash: 'always',
+  integrations: [
+    sitemap({
+      filter: (page) => !page.includes('/search/'),
+    }),
+  ],
+  build: {
+    format: 'directory',
+  },
+});
