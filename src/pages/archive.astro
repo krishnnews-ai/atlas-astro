@@ -1,46 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { getCollection } from 'astro:content';
+import { posts } from '../lib/content';
 
-const collections = await Promise.all([
-  getCollection('posts').catch(() => []),
-  getCollection('blog').catch(() => []),
-]);
-
-const allEntries = collections.flat();
-
-const posts = allEntries
-  .filter((entry) => !entry.data?.draft)
-  .map((entry) => {
-    const rawSlug = entry.slug ?? entry.id.replace(/\.(md|mdx)$/i, '');
-    const cleanSlug = rawSlug.replace(/^\/+|\/+$/g, '');
-    const rawDate =
-      entry.data?.pubDate ??
-      entry.data?.publishedTime ??
-      entry.data?.date ??
-      null;
-    const parsedDate = rawDate ? new Date(rawDate) : null;
-    const timestamp =
-      parsedDate && !Number.isNaN(parsedDate.getTime())
-        ? parsedDate.getTime()
-        : 0;
-    const dateLabel = timestamp
-      ? parsedDate.toISOString().slice(0, 10)
-      : '';
-
-    return {
-      title: entry.data?.title ?? cleanSlug,
-      href: `/${cleanSlug}/`,
-      dateLabel,
-      timestamp,
-    };
-  })
-  .sort((a, b) => b.timestamp - a.timestamp);
+const allPosts = (posts || []).slice().reverse();
 
 const archiveCss = `
-  .archive-wrap { max-width: 960px; margin: 40px auto; padding: 0 20px; }
-  .archive-wrap h1 { font-size: 28px; margin: 0 0 8px; color: #111; }
-  .archive-count { font-size: 14px; color: #666; margin: 0 0 24px; }
+  .archive-wrap { max-width: 960px; margin: 40px auto; padding: 0 20px; font-family: Poppins, sans-serif; }
+  .archive-wrap h1 { font-size: 32px; font-weight: 800; margin: 0 0 8px; color: #111; }
+  .archive-count { font-size: 14px; color: #666; margin: 0 0 24px; padding-bottom: 16px; border-bottom: 3px solid #ff6b00; }
   .archive-list { list-style: none; padding: 0; margin: 0; }
   .archive-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 10px 0; border-bottom: 1px solid #eee; font-size: 15px; }
   .archive-list a { color: #111; text-decoration: none; font-weight: 500; }
@@ -50,20 +17,28 @@ const archiveCss = `
 ---
 
 <Layout
-  title="All Articles Archive | CoinAI News"
-  description="Browse the complete archive of crypto, Bitcoin, Ethereum, regulation, and AI news articles on CoinAI News."
-  css="global"
+  title="All Articles Archive — CoinAI News"
+  description="Browse all published crypto, Bitcoin, Ethereum, regulation, and AI news articles on CoinAI News."
+  bodyClass="archive-page"
+  css="home-default"
+  js="home-default"
+  dir="ltr"
   canonical="/archive/"
+  breadcrumbs={[
+    { name: 'Home', url: '/' },
+    { name: 'All Articles', url: '/archive/' },
+  ]}
 >
   <style is:inline set:html={archiveCss} />
+
   <main class="archive-wrap">
     <h1>All Articles Archive</h1>
-    <p class="archive-count">{posts.length} published articles</p>
+    <p class="archive-count">{allPosts.length} published articles</p>
     <ul class="archive-list">
-      {posts.map((post) => (
+      {allPosts.map((p) => (
         <li>
-          <a href={post.href}>{post.title}</a>
-          {post.dateLabel && <span class="archive-date">{post.dateLabel}</span>}
+          <a href={`/${p.slug}/`}>{p.title}</a>
+          {p.date && <span class="archive-date">{p.date}</span>}
         </li>
       ))}
     </ul>
