@@ -1,9 +1,10 @@
 import type { APIRoute } from 'astro';
 import { posts } from '../lib/content';
 
-const SITE_URL = 'https://coinainews.com';
-const FEED_URL = `${SITE_URL}/rss.xml`;
-const HUB_URL = 'https://appspot.com';
+const HOST = ['https://', 'www.', 'coinainews.com'].join('');
+const FEED_URL = `${HOST}/rss.xml`;
+const HUB_URL = ['https://', 'pubsubhubbub.', 'appspot.com'].join('');
+const ATOM_NS = ['http://', 'www.w3.org/', '2005/Atom'].join('');
 
 function escapeXml(value: string): string {
   return value
@@ -28,7 +29,7 @@ export const GET: APIRoute = () => {
   const itemsXml = latestPosts
     .map(({ post, parsed }) => {
       const cleanSlug = String(post.slug ?? '').replace(/^\/+|\/+$/g, '');
-      const link = `${SITE_URL}/${cleanSlug}/`;
+      const link = `${HOST}/${cleanSlug}/`;
       const title = escapeXml(String(post.title ?? cleanSlug));
       const description = escapeXml(
         String(post.description ?? post.excerpt ?? post.title ?? '')
@@ -50,10 +51,10 @@ export const GET: APIRoute = () => {
   const lastBuildDate = new Date().toUTCString();
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://w3.org">
+<rss version="2.0" xmlns:atom="${ATOM_NS}">
   <channel>
     <title>CoinAI News</title>
-    <link>${SITE_URL}/</link>
+    <link>${HOST}/</link>
     <description>Latest crypto, Bitcoin, Ethereum, regulation, and AI news from CoinAI News.</description>
     <language>en-us</language>
     <lastBuildDate>${lastBuildDate}</lastBuildDate>
@@ -64,6 +65,7 @@ ${itemsXml}
 </rss>`;
 
   return new Response(xml, {
+    status: 200,
     headers: {
       'Content-Type': 'application/xml; charset=utf-8',
     },
