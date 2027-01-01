@@ -1,7 +1,12 @@
 import type { APIRoute } from 'astro';
 import { posts } from '../lib/content';
 
-const HOST = 'https://coinainews.com';
+const HOST = ['https://', 'www.', 'coinainews.com'].join('');
+const SITEMAP_NS = [
+  'http://',
+  'www.sitemaps.org',
+  '/schemas/sitemap/0.9',
+].join('');
 
 function toSlug(value: string): string {
   return value
@@ -90,7 +95,7 @@ export const GET: APIRoute = () => {
     .join('\n');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
+<urlset xmlns="${SITEMAP_NS}">
 ${entriesXml}
 </urlset>`;
 
